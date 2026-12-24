@@ -1,0 +1,13 @@
+{
+  "model": "llama-3.3-70b",
+  "provider": "groq",
+  "slug": "llama33",
+  "temperature": 0.7,
+  "seed": 42,
+  "max_tokens": 512,
+  "inference_date": "2026-05-29T15:04:27.415574",
+  "prompt_num": 4,
+  "shot_type": "few",
+  "n_profiles": 10,
+  "n_questions": 12
+}

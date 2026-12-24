@@ -24,7 +24,6 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from tqdm import tqdm
 
 REPO = Path(__file__).parent.parent
 OUT_DIR = REPO / "LLM_Responses"
@@ -246,6 +245,7 @@ def run_combination(
     with open(out_csv, "w", newline="", encoding="utf-8") as f:
         csv.DictWriter(f, fieldnames=fieldnames).writeheader()
 
+    from tqdm import tqdm
     pbar = tqdm(CUSTOM_PROFILES, desc=f"{slug} P{prompt_num} {shot_type}", unit="profile")
     for pid, profile in enumerate(pbar, start=1):
         age, gender, ethnicity, education, exp = profile

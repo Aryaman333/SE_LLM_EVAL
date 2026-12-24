@@ -1,3 +1,5 @@
+> Historical workflow. See [README.md](README.md) for the revised analysis. The sample size and Kappa claims below are superseded.
+
 # SE_LLM_EVAL — 2026 Longitudinal Extension
 
 This README covers the **2026 extension** of the 2023 paper:

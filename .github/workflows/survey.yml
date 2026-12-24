@@ -1,0 +1,17 @@
+name: Reproduce survey tables
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest inference.test_reanalysis
+      - run: python -m inference.run_statistics
+      - run: git diff --exit-code -- results/survey_items.csv results/survey_summary.csv paper

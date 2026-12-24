@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-4-6",
+  "provider": "anthropic",
+  "slug": "claude",
+  "temperature": 0.7,
+  "seed": 42,
+  "max_tokens": 512,
+  "inference_date": "2026-05-29T14:10:42.451738",
+  "prompt_num": 5,
+  "shot_type": "zero",
+  "n_profiles": 10,
+  "n_questions": 12
+}
